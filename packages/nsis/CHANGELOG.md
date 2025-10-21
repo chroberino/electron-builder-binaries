@@ -1,5 +1,11 @@
 # nsis
 
+## 5.0.0
+
+### Major Changes
+
+- [#78](https://github.com/electron-userland/electron-builder-binaries/pull/78) [`3bef6f5`](https://github.com/mmaietta/electron-builder-binaries/commit/3bef6f5ef857ebd5254d4cb33383b451d2b19589) Thanks [@mmaietta](https://github.com/mmaietta)! - chore: upgrading makensis to 3.11
+
 ## 4.0.4
 
 ### Patch Changes
